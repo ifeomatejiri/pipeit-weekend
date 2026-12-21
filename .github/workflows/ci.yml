@@ -13,3 +13,13 @@ jobs:
 
       - name: Run my checks
         run: bash tests/check.sh
+
+      - name: Try my own actions
+        uses: ./github/actions/build-card
+        with:
+            name: "Ifeoma Tejiri"
+            message: "Built automatically by my own GitHub Action"
+
+
+
+      
