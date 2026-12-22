@@ -1,6 +1,6 @@
 # PipeIt Weekend: my CI/CD pipeline ![pipeline](https://github.com/ifeomatejiri/pipeit-weekend/actions/workflows/pipeline.yml/badge.svg)
 
-**Live site:** [https://ifeomatejiri.github.io/pipeit-weekend/](https://ifeomatejiri.github.io/pipeit-weekend/)
+**Live site:** https://ifeomatejiri.github.io/pipeit-weekend/
 
 A CI/CD pipeline I built with GitHub Actions during PipeIt Weekend by SKILL.SCH. Every change I push is tested, a web page is built by **my own custom GitHub Action**, and the result is published to GitHub Pages automatically. It also rebuilds itself every morning on a schedule.
 
@@ -47,6 +47,19 @@ with:
 - [ ] Add a second test
 - [ ] Publish my action so other repos can use it
 
+## Screenshots
+
+### Successful CI/CD Pipeline (`test` → `build` → `deploy`)
+![Pipeline success](pipeline-success.png)
+
+### Live Status Card (GitHub Pages)
+![Live status card](live-status-card.png)
+
+### Repository Overview
+![README overview](readme-overview.png)
+
 ## About
 
 Built by Ifeoma Tejiri during [PipeIt Weekend](https://skill-sch.com/pipeit) by SKILL.SCH.
+
+
