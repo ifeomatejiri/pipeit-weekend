@@ -55,8 +55,6 @@ with:
 ### Live Status Card (GitHub Pages)
 ![Live status card](live-status-card.png)
 
-### Repository Overview
-![README overview](readme-overview.png)
 
 ## About
 
