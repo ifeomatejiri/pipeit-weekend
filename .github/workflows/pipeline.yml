@@ -33,7 +33,7 @@ jobs:
         uses: ./.github/actions/build-card
         with:
           name: "Ifeoma Tejiri"
-          message: "Built automatically by my own GitHub Action"
+          message: "Updated automatically by CI/CD!"
       - name: Package the website
         uses: actions/upload-pages-artifact@v5
         with:
